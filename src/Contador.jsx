@@ -8,7 +8,7 @@ function Contador() {
             <p className="text-4xl font-extrabold text-verde">{cuenta}</p>
             <div className="flex gap-3">
                 <button
-                    onClick={() => setCuenta(cuenta - 1)}
+                    onClick={() => setCuenta(cuenta > 0 ? cuenta - 1 : 0)}
                     className="w-10 h-10 bg-slate-200 rounded-lg font-bold text-xl"
                 >
                     −
